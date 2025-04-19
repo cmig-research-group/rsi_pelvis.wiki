@@ -4,5 +4,6 @@ Welcome to the rsi_pelvis wiki!
 1. [Introduction](https://github.com/cmig-research-group/rsi_pelvis/wiki#introduction)
 2. [Supported MRI platforms](https://github.com/cmig-research-group/rsi_pelvis/wiki/Supported-MRI-platforms)
 3. [Installation](https://github.com/cmig-research-group/rsi_pelvis/wiki/Installation)
+4. [Processing RSI data](https://github.com/cmig-research-group/rsi_pelvis/wiki/Processing-RSI-data)
 
 # Introduction
