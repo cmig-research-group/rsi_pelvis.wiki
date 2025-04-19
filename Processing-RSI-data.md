@@ -4,4 +4,6 @@ This software is designed to ingest MRI data as one or more sets of DICOM files 
   * Date of scan
      * Series description  
 
-It's OK if your data isn't organized this way, but there are different approaches to processing the data depending on how it's organized. If you want to sort your data in this fashion, you can use the `unpack_data` function.
+It's OK if your data isn't organized this way, but there are different approaches to processing the data depending on how it's organized. 
+
+If you want to organize a set of DICOM files this way, you can use the `unpack_data` function.
