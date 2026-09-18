@@ -62,9 +62,9 @@ Data is saved as a mix of pure MATLAB .mat files and [FreeSurfer-compatible .mgz
 
 **REV_mb0_scalar.mat** - The median signal intensity within the prostate on the averaged b=0 volume of the reverse RSI series. Used to compute the RSI restriction score map.  
 
-**meanFwdRev_DWI_vol_preprocessed_averaged.mgz** - Arithmetic mean of the DWI image volumes from the averaged forward and reverse RSI DWI series (DWI_vol_preprocessed_averaged.mgz and REV_DWI_vol_preprocessed_averaged.mgz). The 4th dimension corresponds to `unique(bvals)` from bvals.mat.
+**meanFwdRev_DWI_vol_preprocessed_averaged.mgz** - Arithmetic mean of the DWI image volumes from the averaged forward and reverse RSI DWI series (DWI_vol_preprocessed_averaged.mgz and REV_DWI_vol_preprocessed_averaged.mgz). The 4th dimension corresponds to `unique(bvals)` from bvals.mat. If only one phase-encoding direction is used for image acquisition, i.e., no "reverse"/"REV" volume is acquired, the contents of this file are identical to DWI_vol_preprocessed_averaged.mgz). 
 
-**meanFwdRev_conventional_ADC_map.mgz** - Arithmetic mean of the ADC maps computed from the averaged image volumes of the forward and reverse RSI DWI series (conventional_ADC_map.mgz and REV_conventional_ADC_map.mgz).
+**meanFwdRev_conventional_ADC_map.mgz** - Arithmetic mean of the ADC maps computed from the averaged image volumes of the forward and reverse RSI DWI series (conventional_ADC_map.mgz and REV_conventional_ADC_map.mgz). If only one phase-encoding direction is used for image acquisition, i.e., no "reverse"/"REV" volume is acquired, the contents of this file are identical to conventional_ADC_map.mgz).
 
 ## RSI results
 **RSI_C_vol_NC.mgz** - RSI compartmental signal maps computed from the forward RSI DWI series, sorted in order of increasing diffusion coefficient (D). The "NC" indicates that the maps were computed after correction for the image noise floor (in addition to all other corrections applied during processing, like for hardware artifacts and B0-inhomogeneity distortions). The size of the 4th dimension matches the number of RSI model compartments used for model fitting. 
@@ -75,9 +75,9 @@ Data is saved as a mix of pure MATLAB .mat files and [FreeSurfer-compatible .mgz
 
 **REV_RSIrs.mgz** - RSI restriction score map computed from the reverse RSI compartmental signal maps. RSIrs is defined as the RSI compartmental signal map with lowest diffusion coefficient, C1, divided by the median signal intensity within the prostate on the averaged b=0 volume (mb0).
 
-**meanFwdRev_RSI_C_vol_NC.mgz** - Arithmetic mean of the RSI compartmental signal maps from the forward and reverse RSI compartmental signal maps (RSI_C_vol_NC.mgz and REV_RSI_C_vol_NC.mgz). The size of the 4th dimension matches the number of RSI model compartments used for model fitting. 
+**meanFwdRev_RSI_C_vol_NC.mgz** - Arithmetic mean of the RSI compartmental signal maps from the forward and reverse RSI compartmental signal maps (RSI_C_vol_NC.mgz and REV_RSI_C_vol_NC.mgz). The size of the 4th dimension matches the number of RSI model compartments used for model fitting. If only one phase-encoding direction is used for image acquisition, i.e., no "reverse"/"REV" volume is acquired, the contents of this file are identical to RSI_C_vol_NC.mgz).
 
-**meanFwdRev_RSIrs.mgz** - Arithmetic mean of the RSIrs maps computed from the forward and reverse RSI compartmental signal maps. 
+**meanFwdRev_RSIrs.mgz** - Arithmetic mean of the RSIrs maps computed from the forward and reverse RSI compartmental signal maps (RSIrs.mgz and REV_RSIrs.mgz). If only one phase-encoding direction is used for image acquisition, i.e., no "reverse"/"REV" volume is acquired, the contents of this file are identical to RSIrs.mgz). 
 
 **lesion_contours_DWI_space.mgz** - Binary masks of any automatically-detected prostate lesions on the RSIrs maps.
 
