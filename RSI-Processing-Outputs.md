@@ -28,6 +28,8 @@ Data is saved as a mix of pure MATLAB .mat files and [FreeSurfer-compatible .mgz
 
 **prostate_contour_DWI_space.mgz** - Binary mask defining the prostate on the T2-weighted volume, resampled into RSI DWI space. 
 
+**pz_contour_DWI_space.mgz** - Binary mask defining the peripheral zone (PZ) on the T2-weighted volume, resampled into RSI DWI space.
+
 **DWI_vol_B0disCo_only.mgz** - Image volumes from forward RSI DWI series, corrected for B0-inhomogeneity distortion artifacts, in the order acquired at scan time. The 4th dimension corresponds to the b-values in bvals.mat.
 
 **REV_DWI_vol_B0disCo_only.mgz** - Image volumes from reverse RSI DWI series, corrected for B0-inhomogeneity distortion artifacts, in the order acquired at scan time. The 4th dimension corresponds to the b-values in REV_bvals.mat.
@@ -88,6 +90,8 @@ Data is saved as a mix of pure MATLAB .mat files and [FreeSurfer-compatible .mgz
 
 **prostate_contour_T2_space.mgz** - Binary mask defining the prostate on the T2-weighted volume.
 
+**pz_contour_T2_space.mgz** - Binary mask defining the peripheral zone (PZ) on the T2-weighted volume.
+
 **urethra_contour_T2_space.mgz** - Binary mask defining the urethra on the T2-weighted volume.
 
 ## DCE data
@@ -121,7 +125,7 @@ The anatomic T2-weighted series, corrected for gradient non-linearity if possibl
 
 ## RT DICOM contours
 ### RT_DICOM
-RT DICOM contours for the prostate and any lesion ROIs. 
+RT DICOM contours for the prostate, peripheral zone, and any lesion ROIs. 
 
 ## DCE data
 ### DCE_subtraction
